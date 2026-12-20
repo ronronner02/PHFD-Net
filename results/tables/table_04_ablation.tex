@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{A0--A4 ablation on SOTS-Indoor. All variants use 300-epoch training from scratch. A3 and A4 contain identical modules and parameters, so their comparison isolates order.}
+\label{tab:ablation}
+\tablefont
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+Variant & PreRoute & SF & Order & PSNR & SSIM & Params \\
+\midrule
+A0 Baseline & $\times$ & $\times$ & -- & 41.41 & 0.9945 & 7.79M \\
+A1 +PreRoute & \checkmark & $\times$ & -- & 41.55 & 0.9947 & 7.88M \\
+A2 +SFBlock & $\times$ & \checkmark & -- & 41.78 & 0.9947 & 8.79M \\
+\textbf{A3 PHFD-Net} & \checkmark & \checkmark & \textbf{PreRoute $\rightarrow$ SF} & \textbf{42.36} & \textbf{0.9950} & 8.88M \\
+A4 Reversed & \checkmark & \checkmark & SF $\rightarrow$ PreRoute & 41.66 & 0.9947 & 8.88M \\
+\bottomrule
+\end{tabular*}
+\end{table}

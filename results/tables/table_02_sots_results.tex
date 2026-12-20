@@ -1,0 +1,33 @@
+\begin{table}[!t]
+\centering
+\caption{Quantitative comparison on SOTS-Indoor and SOTS-Outdoor. Values are PSNR/SSIM. PHFD-Net-FT denotes target-domain fine-tuning from the SOTS-Indoor checkpoint.}
+\label{tab:sots_results}
+\tablefont
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccc}
+\toprule
+Method & Venue & Params & SOTS-Indoor & SOTS-Outdoor \\
+\midrule
+DCP~\tablecite{he2011dark} & TPAMI'11 & -- & 16.61 / 0.855 & 19.14 / 0.861 \\
+AOD-Net~\tablecite{li2017aodnet} & ICCV'17 & 0.002M & 20.51 / 0.816 & 24.14 / 0.920 \\
+GridDehazeNet~\tablecite{liu2019griddehazenet} & ICCV'19 & 0.960M & 32.16 / 0.984 & 30.86 / 0.982 \\
+FFA-Net~\tablecite{qin2020ffanet} & AAAI'20 & 4.456M & 36.59 / 0.989 & 33.57 / 0.984 \\
+MSBDN~\tablecite{dong2020msbdn} & CVPR'20 & 31.35M & 32.77 / 0.981 & 34.81 / 0.986 \\
+AECR-Net~\tablecite{wu2021aecrnet} & CVPR'21 & 2.611M & 37.17 / 0.990 & -- \\
+DehazeFormer-M~\tablecite{song2023dehazeformer} & TIP'23 & 4.634M & 38.46 / 0.994 & 34.29 / 0.983 \\
+DEA-Net-CR~\tablecite{chen2024deanet} & TIP'24 & 3.653M & 41.31 / 0.995 & 36.59 / 0.990 \\
+SFMN~\tablecite{shen2025sfmn} & TIP'25 & 3.424M & 41.44 / 0.995 & 37.72 / \textbf{0.991} \\
+SAD-Net~\tablecite{niu2025sadnet} & Sci. Rep.'25 & 3.15M & 41.71 / 0.993 & 37.78 / 0.990 \\
+SEMN~\tablecite{shen2026semn} & Vis. Intell.'26 & 3.379M & 41.46 / 0.995 & 37.60 / \textbf{0.991} \\
+DCAF-Net~\tablecite{li2026dcafnet} & Sensors'26 & 43.66M & 41.58 / \textbf{0.996} & 37.88 / \textbf{0.991} \\
+\midrule
+\textbf{PHFD-Net} & Ours & 4.744M & \textbf{42.36} / 0.995 & 36.58 / 0.990 \\
+\textbf{PHFD-Net-FT}$^\dagger$ & Ours & 4.744M & -- & \textbf{38.36} / \textbf{0.991} \\
+\bottomrule
+\end{tabular*}
+\vspace{0.4ex}
+\begin{flushleft}
+\tablefont
+Bold values mark the best displayed value in each metric; tied SSIM values are bolded together. External entries are transcribed from the cited source tables. The PHFD-Net-FT row uses initialization from the SOTS-Indoor checkpoint followed by target-domain fine-tuning and is interpreted as an adaptation result rather than a replacement for the matched PHFD-Net row. ``--'' denotes an unavailable or unreported split.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,6 @@
+Variant,PreRoute,SF,Order,PSNR,SSIM,Params
+A0 Baseline,x,x,--,41.41,0.9945,7.79M
+A1 +PreRoute,yes,x,--,41.55,0.9947,7.88M
+A2 +SFBlock,x,yes,--,41.78,0.9947,8.79M
+A3 PHFD-Net,yes,yes,PreRoute -> SF,42.36,0.9950,8.88M
+A4 Reversed,yes,yes,SF -> PreRoute,41.66,0.9947,8.88M

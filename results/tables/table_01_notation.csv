@@ -1,0 +1,8 @@
+Symbol,Shape and meaning
+"$\mathbf{X},\mathbf{Z}_{i},\mathbf{H}_{t},\mathbf{R}$","$\mathbb{R}^{C\times H\times W}$, feature or routed memory"
+"$\bar{\mathbf{q}},\bar{\mathbf{k}}_{t}$","$\mathbb{R}^{d\times H\times W}$, normalized query/key"
+$\alpha_{t}$,"$\mathbb{R}^{1\times H\times W}$, per-pixel memory weight"
+$\mathcal{F}_{r}(\mathbf{V})$,"$\mathbb{C}^{C\times H\times(W/2+1)}$, RFFT spectrum"
+"$\mathbf{A},\mathbf{\Theta}$","$\mathbb{R}^{C\times H\times(W/2+1)}$, amplitude and phase"
+"$\mathbf{S},\mathbf{F},\mathbf{B},\mathbf{Y}$","$\mathbb{R}^{C\times H\times W}$, SFBlock features"
+"$\mathbf{S}_{k},\mathbf{D},\mathbf{Y}_{f}$","$\mathbb{R}^{C\times H\times W}$, skip, decoder, fused feature"

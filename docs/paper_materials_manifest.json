@@ -1,0 +1,450 @@
+{
+  "paper_title": "Pixel-Wise Routing of Deep Historical States Before Spatial-Frequency Correction for Single-Image Dehazing",
+  "manuscript_revision": "2026-11-16",
+  "sync_date": "2026-12-20",
+  "source_directory_name": "PHFD_Net__Pixel_Wise_Deep_State_Residual_Routing_Before_Spatial_Frequency_Correction_for_Single_Image_Dehazing__6_",
+  "source_main_tex_sha256": "54c929322fd8563d6b3fc8215da5199f1b190aeabdd8930624cb56600c7b9e64",
+  "source_main_pdf_sha256": "1890c734df3cea2eac50ad24998a64b2d863f20bb49839789a596f5344fbf5d9",
+  "source_manifest_sha256": "00802ff28c4b1072b058942e3de03b9f401331531e8d2323a4543edc0230fb3a",
+  "source_manifest_files_verified": 26,
+  "figures": [
+    {
+      "number": 1,
+      "label": "fig:overview",
+      "name": "网络整体框架",
+      "source_path": "figures/PHFDNet.png",
+      "path": "assets/framework.png",
+      "sha256": "3f88679153235d3dc865f1433d41651b34f46f4de25e1b0633fa8a7772a7f11e",
+      "bytes": 1061143
+    },
+    {
+      "number": 2,
+      "label": "fig:routing_maps",
+      "name": "A3/A4 路由行为",
+      "source_path": "figures/figure_routing_maps.png",
+      "path": "assets/figure_routing_maps.png",
+      "sha256": "1e3c35479139cf9e5695a9c4646ea16f02800652473864b1a518d93270bc2b3a",
+      "bytes": 1552769
+    },
+    {
+      "number": 3,
+      "label": "fig:routing_pairs",
+      "name": "额外四组路由对照",
+      "source_path": "figures/figure_routing_pairs.png",
+      "path": "assets/figure_routing_pairs.png",
+      "sha256": "0619bae1af6996791298de36156eb4f646a83312ca1cfeb77ed8d2c89e786bc8",
+      "bytes": 4736751
+    },
+    {
+      "number": 4,
+      "label": "fig:qualitative_main",
+      "name": "三个合成基准的定性比较",
+      "source_path": "figures/main_qualitative_current_table.pdf",
+      "path": "assets/main_qualitative_current_table.pdf",
+      "sha256": "a60686442eae144615eed966563565e4fc8fce97c93e8ad2efe8c18dd479455e",
+      "bytes": 6560361
+    },
+    {
+      "number": 5,
+      "label": "fig:real_haze",
+      "name": "真实雾零样本可视化",
+      "source_path": "figures/figure_real_haze_main_v2.png",
+      "path": "assets/teaser.png",
+      "sha256": "00c363589ae28ce6cd50d8c7a9bbbc8340733912ae71b9442e4a7c8d6ca95a76",
+      "bytes": 3566950
+    },
+    {
+      "number": 6,
+      "label": "fig:failure_cases",
+      "name": "真实雾失败与边界案例",
+      "source_path": "figures/figure_real_haze_failure.png",
+      "path": "assets/figure_real_haze_failure.png",
+      "sha256": "37ad51214c773a87a21e38587a7be61165b11f86ea1b075bf01ca4260d4992f5",
+      "bytes": 1780776
+    }
+  ],
+  "derived_previews": [
+    {
+      "path": "assets/qualitative_comparison.png",
+      "source": "assets/main_qualitative_current_table.pdf",
+      "operation": "单页 PDF 以 4 倍矩阵渲染为 PNG，未改动面板",
+      "sha256": "c696b973d562d38deff440e90c9d052a090b57e1efc2c105bb5cfb4ff165d6b6"
+    }
+  ],
+  "tables": [
+    {
+      "number": 1,
+      "label": "tab:notation_shapes",
+      "name": "符号与张量形状",
+      "document": "results/notation.md",
+      "tex_path": "results/tables/table_01_notation.tex",
+      "csv_path": "results/tables/table_01_notation.csv",
+      "source_sha256": "6a4b97670db3f4c14a00f974c5d9d6873fcc1ac69c2efd5a3e98737941a1ef5f",
+      "source_line_start": 77,
+      "source_line_end": 96,
+      "data_rows": 7,
+      "columns": 2,
+      "reference_keys": []
+    },
+    {
+      "number": 2,
+      "label": "tab:sots_results",
+      "name": "SOTS-Indoor / SOTS-Outdoor 主比较",
+      "document": "results/quantitative_results.md",
+      "tex_path": "results/tables/table_02_sots_results.tex",
+      "csv_path": "results/tables/table_02_sots_results.csv",
+      "source_sha256": "e4476f9998ec0b883236c778601d9c8a937b0319d69d22259b0a2615c6ea5f97",
+      "source_line_start": 250,
+      "source_line_end": 282,
+      "data_rows": 14,
+      "columns": 5,
+      "reference_keys": [
+        "chen2024deanet",
+        "dong2020msbdn",
+        "he2011dark",
+        "li2017aodnet",
+        "li2026dcafnet",
+        "liu2019griddehazenet",
+        "niu2025sadnet",
+        "qin2020ffanet",
+        "shen2025sfmn",
+        "shen2026semn",
+        "song2023dehazeformer",
+        "wu2021aecrnet"
+      ]
+    },
+    {
+      "number": 3,
+      "label": "tab:haze4k_results",
+      "name": "Haze4K 主比较",
+      "document": "results/quantitative_results.md",
+      "tex_path": "results/tables/table_03_haze4k_results.tex",
+      "csv_path": "results/tables/table_03_haze4k_results.csv",
+      "source_sha256": "6d987d971cc45463fb732c6632a74100d38e9b841a758556a5bdcc0ee277deb4",
+      "source_line_start": 286,
+      "source_line_end": 316,
+      "data_rows": 12,
+      "columns": 4,
+      "reference_keys": [
+        "chen2024deanet",
+        "dong2020msbdn",
+        "guo2025dmfenet",
+        "hou2025pgarn",
+        "liu2019griddehazenet",
+        "qin2020ffanet",
+        "qin2025mcrfs",
+        "wang2023drgnet",
+        "yang2025figdnet",
+        "yu2023frnet"
+      ]
+    },
+    {
+      "number": 4,
+      "label": "tab:ablation",
+      "name": "A0–A4 顺序消融",
+      "document": "results/ablation_results.md",
+      "tex_path": "results/tables/table_04_ablation.tex",
+      "csv_path": "results/tables/table_04_ablation.csv",
+      "source_sha256": "5cb411907cfe971839d22def5213e710a186bd315fdef1ca58060a2985e63afd",
+      "source_line_start": 323,
+      "source_line_end": 340,
+      "data_rows": 5,
+      "columns": 7,
+      "reference_keys": []
+    },
+    {
+      "number": 5,
+      "label": "tab:freq_mechanism",
+      "name": "频率与空间结构诊断",
+      "document": "results/mechanism_diagnostics.md",
+      "tex_path": "results/tables/table_05_mechanism.tex",
+      "csv_path": "results/tables/table_05_mechanism.csv",
+      "source_sha256": "ac11aa63fa86641b2545f5e1a52ce3b40ae6ec0c586cd0810bf8febc1f0eba02",
+      "source_line_start": 345,
+      "source_line_end": 362,
+      "data_rows": 5,
+      "columns": 5,
+      "reference_keys": []
+    },
+    {
+      "number": 6,
+      "label": "tab:complexity",
+      "name": "重参数化前后部署开销",
+      "document": "results/complexity_profile.md",
+      "tex_path": "results/tables/table_06_deployment.tex",
+      "csv_path": "results/tables/table_06_deployment.csv",
+      "source_sha256": "cc78481904223b6cd61977489e54cec5781f9705dcd408330413697f32979130",
+      "source_line_start": 386,
+      "source_line_end": 403,
+      "data_rows": 3,
+      "columns": 6,
+      "reference_keys": []
+    },
+    {
+      "number": 7,
+      "label": "tab:cross_efficiency",
+      "name": "RTX 4090 同机效率比较",
+      "document": "results/complexity_profile.md",
+      "tex_path": "results/tables/table_07_same_machine_efficiency.tex",
+      "csv_path": "results/tables/table_07_same_machine_efficiency.csv",
+      "source_sha256": "38c9c2973a4b3ecddde7864b80e589553344d4bfd85cd16cfa64a3519e79ac26",
+      "source_line_start": 407,
+      "source_line_end": 427,
+      "data_rows": 5,
+      "columns": 9,
+      "reference_keys": [
+        "chen2024deanet",
+        "cui2024convir",
+        "qin2020ffanet",
+        "song2023dehazeformer"
+      ]
+    },
+    {
+      "number": 8,
+      "label": "tab:rain100l",
+      "name": "Rain100L 参数匹配顺序对照",
+      "document": "results/ordering_outside_dehazing.md",
+      "tex_path": "results/tables/table_08_rain100l.tex",
+      "csv_path": "results/tables/table_08_rain100l.csv",
+      "source_sha256": "0516aabad07f7c3f3f8ffbe5ee566d561e6175b66338ab150d8948676346ad93",
+      "source_line_start": 434,
+      "source_line_end": 448,
+      "data_rows": 2,
+      "columns": 4,
+      "reference_keys": []
+    }
+  ],
+  "table_reference_keys": [
+    "chen2024deanet",
+    "cui2024convir",
+    "dong2020msbdn",
+    "guo2025dmfenet",
+    "he2011dark",
+    "hou2025pgarn",
+    "li2017aodnet",
+    "li2026dcafnet",
+    "liu2019griddehazenet",
+    "niu2025sadnet",
+    "qin2020ffanet",
+    "qin2025mcrfs",
+    "shen2025sfmn",
+    "shen2026semn",
+    "song2023dehazeformer",
+    "wang2023drgnet",
+    "wu2021aecrnet",
+    "yang2025figdnet",
+    "yu2023frnet"
+  ],
+  "limitations": [
+    "仅同步稿件资料，未重新训练、推理或评测。",
+    "外部比较数字按源稿转录，未在本次同步中独立重验。",
+    "原始完整实验记录、代码与权重仍按录用后发布计划处理。"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 83,
+      "sha256": "8a8b142a0eb6c1bca5e95ca3dbe61f97caf0dc816fc0872bd71ca7ab52ab2ca0"
+    },
+    {
+      "path": "assets/figure_real_haze_failure.png",
+      "bytes": 1780776,
+      "sha256": "37ad51214c773a87a21e38587a7be61165b11f86ea1b075bf01ca4260d4992f5"
+    },
+    {
+      "path": "assets/figure_routing_maps.png",
+      "bytes": 1552769,
+      "sha256": "1e3c35479139cf9e5695a9c4646ea16f02800652473864b1a518d93270bc2b3a"
+    },
+    {
+      "path": "assets/figure_routing_pairs.png",
+      "bytes": 4736751,
+      "sha256": "0619bae1af6996791298de36156eb4f646a83312ca1cfeb77ed8d2c89e786bc8"
+    },
+    {
+      "path": "assets/framework.png",
+      "bytes": 1061143,
+      "sha256": "3f88679153235d3dc865f1433d41651b34f46f4de25e1b0633fa8a7772a7f11e"
+    },
+    {
+      "path": "assets/main_qualitative_current_table.pdf",
+      "bytes": 6560361,
+      "sha256": "a60686442eae144615eed966563565e4fc8fce97c93e8ad2efe8c18dd479455e"
+    },
+    {
+      "path": "assets/PHFDNet_architecture.png",
+      "bytes": 1061143,
+      "sha256": "3f88679153235d3dc865f1433d41651b34f46f4de25e1b0633fa8a7772a7f11e"
+    },
+    {
+      "path": "assets/qualitative_comparison.png",
+      "bytes": 3879571,
+      "sha256": "c696b973d562d38deff440e90c9d052a090b57e1efc2c105bb5cfb4ff165d6b6"
+    },
+    {
+      "path": "assets/teaser.png",
+      "bytes": 3566950,
+      "sha256": "00c363589ae28ce6cd50d8c7a9bbbc8340733912ae71b9442e4a7c8d6ca95a76"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 606,
+      "sha256": "c7691f0f56a60c9a7f8831bb9e2da138f1296c4525a511ee68b5dc7026a6b43d"
+    },
+    {
+      "path": "docs/dataset_protocol.md",
+      "bytes": 1169,
+      "sha256": "a1d3c236fd5a4d48b34b87c74a3d174c74bd2d6da41aa0116061c33ecccc5d5b"
+    },
+    {
+      "path": "docs/evaluation_protocol.md",
+      "bytes": 1361,
+      "sha256": "26e7667cc0aa2a12878a46cb107bb2371e2bb060d38f46835f89db98f1c64409"
+    },
+    {
+      "path": "docs/paper_captions_original.tex",
+      "bytes": 3420,
+      "sha256": "22d6811a723ab50ee41d0dcb8ebb756e4923ecc08e70359d66878f0b7b127f0d"
+    },
+    {
+      "path": "docs/paper_materials.md",
+      "bytes": 3263,
+      "sha256": "b2943529bf8e88b74ebcc6de812785dae5239f640e55257f7e54bdabbe382393"
+    },
+    {
+      "path": "docs/release_plan.md",
+      "bytes": 629,
+      "sha256": "7211ceefec6ef02aeb698e81e55f177512b8bff132b968ec47664700048f8164"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "c3a3a2a60f0cc5e44eb5635c912513924937e805a5651930d2c211d99f321002"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3158,
+      "sha256": "03552c1d0ac9aa1cab108aba8dd5afe2c86da664240b6df675ac0826f2c4066f"
+    },
+    {
+      "path": "results/ablation_results.md",
+      "bytes": 1308,
+      "sha256": "dad63d3b8998d297779770bfb7ce3df1bffec74e4f29a174290e3c45b975f61b"
+    },
+    {
+      "path": "results/complexity_profile.md",
+      "bytes": 2268,
+      "sha256": "a2bc06210becc96aaefaad2635ce02661b60205fdf7a7862e6ae2dd6860f8331"
+    },
+    {
+      "path": "results/mechanism_diagnostics.md",
+      "bytes": 1494,
+      "sha256": "b9cf16fd13aec6acfe98a92cf77c8ba29b9caafa5ff0d6ace6d645de716a1144"
+    },
+    {
+      "path": "results/notation.md",
+      "bytes": 1171,
+      "sha256": "f962f79ed73d33453026489abeacb6d7d30b8c86965093c318e4439531f353cd"
+    },
+    {
+      "path": "results/ordering_outside_dehazing.md",
+      "bytes": 1090,
+      "sha256": "de6b1263afc6dc5c96aa6745257aed62466ae32f348b69b8cdd38779195ff96b"
+    },
+    {
+      "path": "results/quantitative_results.md",
+      "bytes": 3016,
+      "sha256": "75d42726348457e8a3312ce9fd1b5296b516a71f6c3182a2fba4fc2753b99c9e"
+    },
+    {
+      "path": "results/tables/README.md",
+      "bytes": 2068,
+      "sha256": "b51387651c24b3e95283e148f8a9907437d1b51a77ea64c9ac3b9fb403910e40"
+    },
+    {
+      "path": "results/tables/references.bib",
+      "bytes": 8207,
+      "sha256": "cfd1b0a4625db0888d0ea173c1bfc4c6df1064cc26f888db8b490b778cc3bf76"
+    },
+    {
+      "path": "results/tables/table_01_notation.csv",
+      "bytes": 702,
+      "sha256": "325d40e768a198c74c606a779a43a3ca82be55f7207303f953db55e1391737f2"
+    },
+    {
+      "path": "results/tables/table_01_notation.tex",
+      "bytes": 1033,
+      "sha256": "4d16aef726a04e9b2066f17114082ba75875bf1c9658a04733a1175e223e68c2"
+    },
+    {
+      "path": "results/tables/table_02_sots_results.csv",
+      "bytes": 751,
+      "sha256": "862e92e4ef1754e4391cf07461c1c9c711dafc0f1cd95951650fabbcf98d0772"
+    },
+    {
+      "path": "results/tables/table_02_sots_results.tex",
+      "bytes": 2194,
+      "sha256": "db9745daca041f948ba208d86a1cd0b6fbb9c31065dc12610338b0af9528c06c"
+    },
+    {
+      "path": "results/tables/table_03_haze4k_results.csv",
+      "bytes": 509,
+      "sha256": "f2610cc5f64397b7403f8d17eeb126c41ac840c1db8c64cd265ba685cc715a41"
+    },
+    {
+      "path": "results/tables/table_03_haze4k_results.tex",
+      "bytes": 1808,
+      "sha256": "1bbd1bba9b638a238e73bee31dfdf6b2918ccd1348a20d9658fb1d8ff2e20e5a"
+    },
+    {
+      "path": "results/tables/table_04_ablation.csv",
+      "bytes": 270,
+      "sha256": "08bf0486b26e1bdfab19820936169c321c7d9f0e82f8aeaed8a9218939b36ac7"
+    },
+    {
+      "path": "results/tables/table_04_ablation.tex",
+      "bytes": 878,
+      "sha256": "48d9aeed01c5911ec9c0ad817f16620496d8c7dd1a91a3fd8a86140c828cce4b"
+    },
+    {
+      "path": "results/tables/table_05_mechanism.csv",
+      "bytes": 267,
+      "sha256": "a574c712e3e3d28c9e7598a2b9f4a2a3534712675aa80d937a19a483e79d8b11"
+    },
+    {
+      "path": "results/tables/table_05_mechanism.tex",
+      "bytes": 735,
+      "sha256": "0abef65d292b92a2d7f850a438a0ffc4703aa790329008a332d2e73ac64f5371"
+    },
+    {
+      "path": "results/tables/table_06_deployment.csv",
+      "bytes": 305,
+      "sha256": "157d38e0ded6828172d993b7bd11d4059198ec52e76f706ffb6c39b6c8e78203"
+    },
+    {
+      "path": "results/tables/table_06_deployment.tex",
+      "bytes": 756,
+      "sha256": "b3a82cccfc1856a96228ff5ed41b424280e24fbcecf5092d25db23604a0b57a9"
+    },
+    {
+      "path": "results/tables/table_07_same_machine_efficiency.csv",
+      "bytes": 461,
+      "sha256": "33f59ba8a824506828683448201c2800574fab4758be418e3602299403afaddd"
+    },
+    {
+      "path": "results/tables/table_07_same_machine_efficiency.tex",
+      "bytes": 1426,
+      "sha256": "9ca5979b9a98692ae387dd84487a9deb75fbfb6a3db498d865b94612d5e71c7d"
+    },
+    {
+      "path": "results/tables/table_08_rain100l.csv",
+      "bytes": 116,
+      "sha256": "34ab8578cf9e0b9ddad2af671c6d677fe5f5a56aeb01ad85cdf3ba3632abbdba"
+    },
+    {
+      "path": "results/tables/table_08_rain100l.tex",
+      "bytes": 471,
+      "sha256": "1357a52bd6b886d84da9817b3ad351788f46938e46a82e3303607d69efe918b8"
+    }
+  ]
+}

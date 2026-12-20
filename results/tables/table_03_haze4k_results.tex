@@ -1,0 +1,31 @@
+\begin{table}[!t]
+\centering
+\caption{Quantitative comparison on Haze4K. Values are PSNR/SSIM. PHFD-Net is trained for this benchmark; PHFD-Net-FT reports target-domain adaptation in the final row.}
+\label{tab:haze4k_results}
+\tablefont
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcc}
+\toprule
+Method & Venue & Params & Haze4K \\
+\midrule
+GridDehazeNet~\tablecite{liu2019griddehazenet} & ICCV'19 & 0.960M & 23.29 / 0.930 \\
+FFA-Net~\tablecite{qin2020ffanet} & AAAI'20 & 4.456M & 26.96 / 0.950 \\
+MSBDN~\tablecite{dong2020msbdn} & CVPR'20 & 31.35M & 22.99 / 0.850 \\
+FRNet-Big~\tablecite{yu2023frnet} & Electronics'23 & 4.079M & 33.19 / 0.990 \\
+DRGNet-L~\tablecite{wang2023drgnet} & J. Imaging'23 & 3.146M & 33.21 / 0.988 \\
+DEA-Net-CR~\tablecite{chen2024deanet} & TIP'24 & 3.653M & 34.25 / 0.989 \\
+DMFE-T~\tablecite{guo2025dmfenet} & Mult. Syst.'25 & 1.287M & 34.84 / 0.989 \\
+PGARN~\tablecite{hou2025pgarn} & SIVP'25 & 24.05M & 33.34 / 0.988 \\
+FIGD-Net~\tablecite{yang2025figdnet} & Symmetry'25 & 1.780M & 28.645 / 0.953 \\
+MCRFS-Net~\tablecite{qin2025mcrfs} & Sci. Rep.'25 & 8.116M & 34.58 / \textbf{0.991} \\
+\midrule
+\textbf{PHFD-Net} & Ours & 4.744M & \textbf{34.95} / 0.990 \\
+\textbf{PHFD-Net-FT}$^\dagger$ & Ours & 4.744M & \textbf{38.54} / \textbf{0.994} \\
+\bottomrule
+\end{tabular*}
+\vspace{0.4ex}
+\begin{flushleft}
+\tablefont
+Bold values mark the best PSNR and SSIM among the external methods and matched PHFD-Net. The final PHFD-Net-FT row reports adaptation, with its results highlighted separately. External results and parameter counts are reported from the cited papers. PHFD-Net uses 4.744M deploy-time parameters (8.880M before re-parameterization). $^\dagger$Target-domain fine-tuning from the SOTS-Indoor checkpoint.
+\end{flushleft}
+\end{table}

@@ -1,36 +1,13 @@
-# Dataset Protocol
+# 数据集协议
 
-PHFD-Net is evaluated on SOTS-Indoor, Haze4K, and SOTS-Outdoor.
+本页对应 2026-11-16 版主稿，数据集由原始提供方发布；不上传数据集或本地数据路径。
 
-## SOTS-Indoor
+- **SOTS-Indoor：** RESIDE 室内协议，ITS 训练、500 张 SOTS-Indoor 图像评测；A0–A4 使用统一 300-epoch 从头训练。
+- **Haze4K：** 1,000 张测试图像；主表 PHFD-Net 为该基准训练结果，PHFD-Net-FT 从 SOTS-Indoor 初始化后适配目标域。
+- **SOTS-Outdoor：** 500 张测试图像，采用清理后的完整 OTS 设置及 Pillow 8.3.2 解码协议；匹配训练与微调分开报告。
+- **I-HAZE、O-HAZE、NH-HAZE：** 当前稿件展示成对真实雾图像的零样本输出、GT 与局部放大，以及失败案例；不作为新增定量主基准。
+- **Rain13K / Rain100L：** 辅助顺序实验采用共同 Rain13K 训练协议，Rain100L 提供验证集。两臂参数相同，仅改变 PreRoute 与 SF 顺序；不将这一验证集观察泛化为所有去雨任务。
 
-SOTS-Indoor is used for indoor dehazing evaluation under the RESIDE indoor
-protocol. The matched setting trains on the corresponding indoor training split and
-evaluates on the SOTS-Indoor test/validation protocol used in the paper.
+训练使用 256 x 256 随机裁剪、batch size 16，余弦学习率从 1e-4 到 1e-6；损失权重为 L1 1.0、对比项 0.1。
 
-## Haze4K
-
-Haze4K is used for synthetic dehazing evaluation. The standard PHFD-Net row reports
-the matched/scratch Haze4K setting. The PHFD-Net-FT row reports target-domain
-fine-tuning initialized from the SOTS-Indoor checkpoint.
-
-## SOTS-Outdoor
-
-SOTS-Outdoor is used for outdoor dehazing evaluation under the outdoor RESIDE
-protocol. Outdoor results are reported separately from indoor and Haze4K results
-because data generation, haze density, and image-compression properties differ. The
-matched SOTS-Outdoor number follows the Pillow 8.3.2 JPEG decoding protocol used for
-the paper table.
-
-## Protocol Types
-
-- **Matched**: training and evaluation follow the same target benchmark protocol.
-- **Scratch**: the target benchmark is trained without using another target-domain
-  checkpoint as initialization.
-- **Fine-tuning**: target-domain training is initialized from a checkpoint trained
-  on another dataset.
-- **Zero-shot qualitative**: real-haze examples are used only for visual inspection,
-  not for full-reference quantitative comparison.
-
-The public datasets above are available from their original sources; local dataset
-paths are not part of this repository.
+[图表总目录](paper_materials.md) / [评测协议](evaluation_protocol.md)

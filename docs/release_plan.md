@@ -1,14 +1,14 @@
-# Release Plan
+# 发布计划
 
-This repository is currently the project page for PHFD-Net while the paper is under
-review. It shares paper-level information: method overview, quantitative and ablation
-results, complexity profiling, figures, and dataset/evaluation protocol notes.
+本仓库当前是 PHFD-Net 的论文资料页。已同步 2026-11-16 版稿件的 6 张图、8 张表、方法概览及数据集／评测说明；不据此声明已录用或已发表。
 
-Upon acceptance, the authors plan to release:
+论文录用后，计划公开：
 
-- inference code;
-- training code and configurations;
-- pretrained checkpoints;
-- evaluation scripts;
-- re-parameterization conversion utilities (train-time to deploy-time);
-- dataset preparation instructions.
+- 训练与推理代码、配置；
+- 预训练权重；
+- 评测脚本；
+- 训练态到部署态的重参数化转换工具；
+- 数据准备说明；
+- 整理后的逐变体检查点、完整训练日志、机器可读实验记录及两种顺序的完整路由图记录。
+
+当前发布的 CSV / LaTeX 仅转录稿件中的表格，不代表上述原始实验记录已经完整公开。

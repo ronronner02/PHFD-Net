@@ -1,56 +1,55 @@
-# PHFD-Net: A Locally Re-parameterized Hierarchical Spatial-Frequency Network for Single Image Dehazing
+# PHFD-Net
 
-Project page for **PHFD-Net**. The paper is currently under review at IEEE TCSVT.
+**论文标题（原文）：** Pixel-Wise Routing of Deep Historical States Before Spatial-Frequency Correction for Single-Image Dehazing
 
-This repository shares paper-level information — method overview, results, figures,
-and evaluation-protocol notes. **Source code, pretrained models, and evaluation
-scripts will be released upon acceptance** (see [docs/release_plan.md](docs/release_plan.md)).
+本仓库是 PHFD-Net 的论文资料页，现已与 **2026-11-16 版稿件**同步。仅说明稿件与资料版本，不声明已录用或已发表。
 
-![PHFD-Net teaser](assets/teaser.png)
+当前公开方法概览、6 张论文图片、8 张表格及评测协议说明。**实现、训练／评测脚本和预训练权重计划在论文录用后发布**，详见[发布计划](docs/release_plan.md)。
 
-## Overview
+## 方法概览
 
-PHFD-Net is a hierarchical single-image dehazing network that combines local
-detail-enhanced restoration, deep-state residual routing, and a spatial-frequency
-bottleneck. Local branches are re-parameterizable, so the deployed model runs as a
-compact single-branch graph (4.74 M parameters) without changing its outputs.
+PHFD-Net 在层次化去雾网络的深层瓶颈中，先由 PreRoute 将四个历史深层状态压缩为两个记忆张量，再以逐像素 query–key softmax 路由其残差贡献，最后进行空间–频率校正。
 
-## Method
+- **A3：PreRoute -> SF**，先选择历史表示，再执行移位窗口交互与 RFFT 幅度／相位调制。
+- **A4：SF -> PreRoute**，相同模块与参数量的反序对照。
+- 局部分支结构重参数化将训练态约 8.880M 参数折叠为部署态约 4.744M；PreRoute 与 SF 保持显式。
 
-- local detail-enhanced restoration;
-- deep-state history residual routing (PreRoute-SF);
-- spatial-frequency bottleneck refinement;
-- local-branch re-parameterization for efficient deployment.
+![PHFD-Net 网络框架](assets/framework.png)
 
-![PHFD-Net framework](assets/framework.png)
+## 论文图表
 
-## Results
+**[完整图表目录：6 张图、8 张表](docs/paper_materials.md)** · **[CSV / LaTeX / 表内引用](results/tables/README.md)**
 
-- Benchmark comparison: [results/quantitative_results.md](results/quantitative_results.md)
-- Ablation study: [results/ablation_results.md](results/ablation_results.md)
-- Complexity and speed: [results/complexity_profile.md](results/complexity_profile.md)
+- [定量比较：SOTS-Indoor、SOTS-Outdoor 与 Haze4K](results/quantitative_results.md)
+- [A0–A4 消融：统一 300-epoch 协议](results/ablation_results.md)
+- [空间–频率机制诊断与路由行为](results/mechanism_diagnostics.md)
+- [部署开销与 RTX 4090 同机效率](results/complexity_profile.md)
+- [Rain100L 辅助顺序对照](results/ordering_outside_dehazing.md)
+- [符号与张量形状](results/notation.md)
 
-![Qualitative comparison](assets/qualitative_comparison.png)
+![SOTS-Indoor、Haze4K、SOTS-Outdoor 定性比较](assets/qualitative_comparison.png)
 
-## Datasets and evaluation protocol
+上图的 [PDF 原件](assets/main_qualitative_current_table.pdf) 与稿件一致。Haze4K 中 FFA-Net 和 DehazeFormer-M 使用 indoor 检查点作跨数据集可视化；详细边界见[图表目录](docs/paper_materials.md)。
 
-- [docs/dataset_protocol.md](docs/dataset_protocol.md)
-- [docs/evaluation_protocol.md](docs/evaluation_protocol.md)
+### 路由与真实雾场景
 
-Benchmarks: SOTS-Indoor, Haze4K, and SOTS-Outdoor. Fine-tuned results are reported
-separately from matched/scratch comparisons. The SOTS-Outdoor row uses the
-Pillow 8.3.2 JPEG decoding protocol.
+- [A3/A4 路由图](assets/figure_routing_maps.png) / [额外四组对照](assets/figure_routing_pairs.png)
+- [真实雾零样本可视化](assets/teaser.png) / [失败与边界案例](assets/figure_real_haze_failure.png)
 
-## Release plan
+真实雾图片来自成对 I-HAZE、O-HAZE、NH-HAZE，仅作为零样本定性证据，不新增定量基准结果。
 
-See [docs/release_plan.md](docs/release_plan.md). Code and pretrained models will be
-released after the paper is accepted.
+## 数据与评测协议
 
-## Citation
+[数据集协议](docs/dataset_protocol.md) · [评测协议](docs/evaluation_protocol.md)
 
-The bibliographic information will be updated once the paper is published. See
-[CITATION.cff](CITATION.cff).
+主比较区分匹配／从头训练与 PHFD-Net-FT 目标域微调。主消融为 300-epoch，不与旧 100-epoch 表混合；参数量区分训练态与部署态。SOTS-Outdoor 沿用 Pillow 8.3.2 JPEG 解码协议。
 
-## License
+## 引用与发布
 
-Released under the [MIT License](LICENSE).
+[CITATION.cff](CITATION.cff) 已同步论文标题及稿件作者，正式出版信息待发表后补充。[发布计划](docs/release_plan.md) 保持录用后公开代码与权重的边界。
+
+本次为资料同步，未重新训练或评测。[来源与 SHA-256 清单](docs/paper_materials_manifest.json) 可用于核对文件版本。
+
+## 许可
+
+保留仓库现有的 [MIT License](LICENSE)。

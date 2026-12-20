@@ -1,0 +1,3 @@
+Configuration,PSNR,SSIM,Delta PSNR
+A4': SF -> PreRoute,35.2697,0.9668,--
+A3': PreRoute -> SF,35.4916,0.9668,+0.2219

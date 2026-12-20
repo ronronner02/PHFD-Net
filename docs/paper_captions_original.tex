@@ -1,0 +1,41 @@
+\caption{Overall framework of PHFD-Net. Shallow and middle stages preserve local structures, while the level-3 bottleneck follows the A3 PreRoute $\rightarrow$ SF organization. The routing operation and spatial-frequency blocks are defined in the following subsections.}
+\label{fig:overview}
+
+\caption{Notation and tensor shapes used in the module definitions.}
+\label{tab:notation_shapes}
+
+\caption{Quantitative comparison on SOTS-Indoor and SOTS-Outdoor. Values are PSNR/SSIM. PHFD-Net-FT denotes target-domain fine-tuning from the SOTS-Indoor checkpoint.}
+\label{tab:sots_results}
+
+\caption{Quantitative comparison on Haze4K. Values are PSNR/SSIM. PHFD-Net is trained for this benchmark; PHFD-Net-FT reports target-domain adaptation in the final row.}
+\label{tab:haze4k_results}
+
+\caption{A0--A4 ablation on SOTS-Indoor. All variants use 300-epoch training from scratch. A3 and A4 contain identical modules and parameters, so their comparison isolates order.}
+\label{tab:ablation}
+
+\caption{A0--A4 mechanism diagnostics on all 500 SOTS-Indoor images. Lower is better.}
+\label{tab:freq_mechanism}
+
+\caption{PreRoute behavior under A3 and A4 on the same SOTS-Indoor image. Each row shows the hazy input, output, ground truth, two memory weights $\alpha_1/\alpha_2$, and the output error. A3 forms region-coherent memory assignments and a lower error map. Across eight images, A3 reaches a commitment of 0.156 [0.120, 0.190] and total variation of 0.0394 [0.0295, 0.0463], compared with 0.111 [0.099, 0.132] and 0.0669 [0.0556, 0.0756] for A4.}
+\label{fig:routing_maps}
+
+\caption{Four additional routing-map pairs: (a) 1407\_10, (b) 1421\_3, (c) 1435\_6, and (d) 1449\_9. Within each panel, the upper row is A3 (PreRoute $\rightarrow$ SF), and the lower row is A4 (SF $\rightarrow$ PreRoute). The color scales are preserved from the stored per-sample montages.}
+\label{fig:routing_pairs}
+
+\caption{Multi-resolution deployment profile before and after local-branch re-parameterization.}
+\label{tab:complexity}
+
+\caption{Same-machine efficiency on an NVIDIA RTX 4090. All architectures use batch size 1, FP32, identical warm-up/timing settings, and randomly initialized weights so the table compares executable architecture cost rather than accuracy.}
+\label{tab:cross_efficiency}
+
+\caption{Parameter-matched order comparison on Rain100L.}
+\label{tab:rain100l}
+
+\caption{Qualitative comparison on SOTS-Indoor, Haze4K, and SOTS-Outdoor. Columns show Input, FFA-Net, DEA-Net, DehazeFormer-M, PHFD-Net, and GT for the same paired sample in each row. FFA-Net and DehazeFormer-M use the corresponding indoor/outdoor checkpoints for SOTS; their Haze4K outputs use indoor checkpoints for cross-dataset visualization. The DEA-Net panels retain the method label from the source visualizations.}
+\label{fig:qualitative_main}
+
+\caption{Zero-shot real-haze visualization on paired I-HAZE, O-HAZE, and NH-HAZE examples. The columns show Hazy, PHFD-Net-ZS, and GT with matched zoom regions. The figure examines synthetic-to-real transfer qualitatively and is not an additional quantitative benchmark.}
+\label{fig:real_haze}
+
+\caption{Representative real-haze boundary cases. The columns show Hazy, PHFD-Net-ZS, GT, and a failure zoom. I-HAZE illustrates the information loss caused by strong illumination saturation, whereas NH-HAZE shows residual haze and contrast mismatch under extremely non-uniform haze.}
+\label{fig:failure_cases}

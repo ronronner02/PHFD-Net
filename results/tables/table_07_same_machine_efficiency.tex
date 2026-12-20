@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\caption{Same-machine efficiency on an NVIDIA RTX 4090. All architectures use batch size 1, FP32, identical warm-up/timing settings, and randomly initialized weights so the table compares executable architecture cost rather than accuracy.}
+\label{tab:cross_efficiency}
+\tablefont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc}
+\toprule
+\multirow{2}{*}{Method} & \multirow{2}{*}{Venue} & \multirow{2}{*}{Params (M)} & \multicolumn{3}{c}{Latency (ms) $\downarrow$} & \multicolumn{3}{c}{Peak memory (MB) $\downarrow$} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+ & & & $256^2$ & $512^2$ & $1024^2$ & $256^2$ & $512^2$ & $1024^2$ \\
+\midrule
+DEA-Net-CR~\tablecite{chen2024deanet} & TIP'24 & \textbf{3.653} & \textbf{6.55} & \textbf{10.58} & \textbf{55.02} & \textbf{86.3} & \underline{304.2} & \underline{1163.0} \\
+FFA-Net~\tablecite{qin2020ffanet} & AAAI'20 & \underline{4.456} & 17.87 & 98.64 & 469.91 & 130.7 & 471.2 & 1833.2 \\
+DehazeFormer-M~\tablecite{song2023dehazeformer} & TIP'23 & 4.634 & 22.01 & 41.03 & 240.90 & 197.6 & 689.2 & 2649.6 \\
+ConvIR~\tablecite{cui2024convir} & TPAMI'24 & 8.631 & 21.68 & 24.25 & 114.06 & 137.9 & 452.6 & 1711.3 \\
+\midrule
+\textbf{PHFD-Net (deploy)} & Ours & 4.744 & \underline{12.95} & \underline{16.17} & \underline{70.23} & \underline{87.1} & \textbf{260.4} & \textbf{951.3} \\
+\bottomrule
+\end{tabular*}
+\end{table}

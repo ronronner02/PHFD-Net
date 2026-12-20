@@ -1,0 +1,6 @@
+Method,Venue,Params (M),Latency 256^2 (ms),Latency 512^2 (ms),Latency 1024^2 (ms),Peak memory 256^2 (MB),Peak memory 512^2 (MB),Peak memory 1024^2 (MB)
+DEA-Net-CR,TIP'24,3.653,6.55,10.58,55.02,86.3,304.2,1163.0
+FFA-Net,AAAI'20,4.456,17.87,98.64,469.91,130.7,471.2,1833.2
+DehazeFormer-M,TIP'23,4.634,22.01,41.03,240.90,197.6,689.2,2649.6
+ConvIR,TPAMI'24,8.631,21.68,24.25,114.06,137.9,452.6,1711.3
+PHFD-Net (deploy),Ours,4.744,12.95,16.17,70.23,87.1,260.4,951.3

@@ -1,6 +1,16 @@
 cff-version: 1.2.0
-title: "PHFD-Net: A Locally Re-parameterized Hierarchical Spatial-Frequency Network for Single Image Dehazing"
-message: "If you use this work, please cite it. Bibliographic information will be updated after publication."
+title: "Pixel-Wise Routing of Deep Historical States Before Spatial-Frequency Correction for Single-Image Dehazing"
+message: "如使用本工作，请引用论文。当前信息对应 2026-11-16 版稿件，正式出版信息将在发表后更新。"
 authors:
-  - name: "PHFD-Net Authors"
+  - family-names: "Zhao"
+    given-names: "Haofeng"
+  - family-names: "Wang"
+    given-names: "Xin"
+  - family-names: "Chen"
+    given-names: "Huairui"
+  - family-names: "Yan"
+    given-names: "Jingwen"
+  - family-names: "Wang"
+    given-names: "Fengtao"
+repository-code: "https://github.com/ronronner02/PHFD-Net"
 license: MIT
